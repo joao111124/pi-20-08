@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gráficos - OptiLife Economy</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #d2dae2;
+      margin: 0;
+    }
+
+    header {
+      background-color: #14365d;
+      color: white;
+      padding: 15px 30px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 10px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      padding: 30px;
+      gap: 30px;
+    }
+
+    .graficos {
+      flex: 2;
+      background-color: #aab6c3;
+      padding: 20px;
+      border-radius: 16px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      min-width: 300px;
+    }
+
+    .graficos canvas {
+      max-width: 100% !important;
+      height: auto !important;
+    }
+
+    .graficos-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .grafico-item {
+      flex: 1 1 300px;
+      min-width: 280px;
+    }
+
+    .painel-lateral {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      min-width: 280px;
+    }
+
+    .card {
+      background-color: #14365d;
+      color: white;
+      padding: 20px;
+      border-radius: 12px;
+      text-align: center;
+    }
+
+    .card-branco {
+      background-color: white;
+      color: #14365d;
+      border: 1px solid #14365d;
+    }
+
+    footer {
+      background-color: #0d1e33;
+      color: white;
+      text-align: center;
+      padding: 10px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div><strong>OptiLife</strong> Economy</div>
+    <nav>
+      <a href="#">Início</a>
+      <a href="#">Dashboard</a>
+      <a href="#">Relatórios e Histórico</a>
+      <a href="#">Educação e Sustentabilidade</a>
+      <a href="#">Dicas</a>
+      <a href="#">Sobre o site</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <div class="graficos">
+      <h2>Gráficos</h2>
+      <p>Detalhes da economia mensal</p>
+      <div class="graficos-grid">
+        <div class="grafico-item">
+          <canvas id="graficoPizza"></canvas>
+        </div>
+        <div class="grafico-item">
+          <canvas id="graficoBarra"></canvas>
+        </div>
+      </div>
+    </div>
+
+    <div class="painel-lateral">
+      <div class="card">
+        <h3>🔌 Energia Utilizada Hoje</h3>
+        <p style="font-size: 2em; margin: 10px 0;">2,5 kWh</p>
+        <p>Consumo registrado até agora</p>
+      </div>
+
+      <div class="card card-branco">
+        <h3>💧 Água Utilizada Hoje</h3>
+        <p style="font-size: 2em; margin: 10px 0;">230 litros</p>
+        <p>Consumo acumulado do dia</p>
+      </div>
+
+      <div class="card">
+        <h4>🔍 Insights Rápidos</h4>
+        <ul style="text-align: left; font-size: 0.9em; padding-left: 20px;">
+          <li>O chuveiro elétrico representa 25% do consumo</li>
+          <li>Ar-condicionado é o segundo maior vilão</li>
+          <li>Iluminação LED pode reduzir até 80% do gasto com luz</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    © 2025 OptiLife Economy. Todos os direitos reservados.
+  </footer>
+
+  <script>
+    const dados = [300, 200, 250, 100, 50, 100];
+    const total = dados.reduce((a, b) => a + b, 0);
+
+    new Chart(document.getElementById('graficoPizza'), {
+      type: 'pie',
+      data: {
+        labels: ['Geladeira', 'Ar-condicionado', 'Chuveiro Elétrico', 'Iluminação', 'Máquina de Lavar', 'Outros'],
+        datasets: [{
+          label: 'Consumo (unidades)',
+          data: dados,
+          backgroundColor: ['#2980b9', '#27ae60', '#e67e22', '#f1c40f', '#9b59b6', '#7f8c8d']
+        }]
+      },
+      options: {
+        plugins: {
+          tooltip: {
+            callbacks: {
+              label: context => {
+                let val = context.raw;
+                let percent = ((val / total) * 100).toFixed(1);
+                return `${context.label}: ${val} unidades (${percent}%)`;
+              }
+            }
+          },
+          legend: {
+            position: 'bottom'
+          }
+        }
+      }
+    });
+
+    new Chart(document.getElementById('graficoBarra'), {
+      type: 'bar',
+      data: {
+        labels: ['Geladeira', 'Ar-condicionado', 'Chuveiro Elétrico', 'Iluminação', 'Máquina de Lavar', 'Outros'],
+        datasets: [{
+          label: 'Consumo Mensal (em unidades)',
+          data: dados,
+          backgroundColor: '#2c3e50'
+        }]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        scales: {
+          y: {
+            beginAtZero: true
+          }
+        },
+        plugins: {
+          legend: {
+            display: false
+          }
+        }
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard de Energia</title>
+  <link rel="stylesheet" href="editperfil.css">
+</head>
+<body>
+  <div class="profile">
+
+    <div class="avatar">
+      <button>
+    <li><a class="dropdown-item" href="perfil.html">Alterar Perfil</a></li>
+  </ul>
+</button>
+      
+    <div class="perfil-header">
+  <div class="perfil-info">
+    <h2 id="nomeUsuario">Usuário</h2>
+    <p id="localUsuario">Cidade, Estado</p>
+    <button class="verificado">Conta verificada</button>
+    <p>Membro desde: <span id="membroDesde"></span></p>
+  </div>
+
+  <div class="perfil-foto">
+    <img id="fotoPerfil" src="" alt="Foto do usuário">
+  </div>
+</div>
+
+
+
+  <section class="locations">
+    <h3>Minhas Localizações</h3>
+    <div class="location-list" id="locationList"></div>
+    <button class="add-location">+ Adicionar Local</button>
+  </section>
+
+  <section class="stats" id="statsSection">
+    <h3>Minhas Estatísticas</h3>
+    <div class="stat-boxes">
+      <!-- Será preenchido via JS -->
+    </div>
+  </section>
+
+  <section class="history">
+    <h3>Histórico Recente</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Local</th>
+          <th>Data</th>
+          <th>Duração</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody id="historyTable">
+        <!-- Será preenchido via JS -->
+      </tbody>
+    </table>
+  </section>
+
+  <script src="editperfil.js"></script>
+</body>
+</html>

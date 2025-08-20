@@ -1,0 +1,137 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #121212;
+  color: #f0f0f0;
+}
+
+.profile {
+  display: flex;
+  background: #1e1e1e;
+  padding: 20px;
+  align-items: center;
+  border-bottom: 3px solid hsl(219, 100%, 50%);
+}
+
+.avatar button {
+  background-color: hsl(0, 0%, 0%);
+  color: white;
+  border: none;
+  padding: 8px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.info {
+  margin-left: 20px;
+}
+
+.verified {
+  display: inline-block;
+  background: #4CAF50;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 5px;
+  margin: 5px 0;
+}
+
+.locations, .stats, .history {
+  background: #1e1e1e;
+  margin: 20px;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.location-list .location {
+  display: flex;
+  justify-content: space-between;
+  margin: 10px 0;
+  align-items: center;
+}
+
+.status.on {
+  color: #4CAF50;
+  cursor: pointer;
+}
+
+.status.off {
+  color: #f44336;
+  cursor: pointer;
+}
+
+.add-location {
+  margin-top: 10px;
+  padding: 8px;
+  background-color: #333;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.stat-boxes {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.stat {
+  background: #2b2b2b;
+  padding: 15px;
+  flex: 1;
+  border-radius: 5px;
+  min-width: 150px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  color: #ddd;
+}
+
+thead {
+  background: #333;
+}
+
+td, th {
+  padding: 10px;
+  border: 1px solid #444;
+}
+
+.resolved {
+  background: #4CAF50;
+  color: white;
+  padding: 5px 8px;
+  border-radius: 4px;
+}
+
+.perfil-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #1c1c1c;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.perfil-info {
+  color: #fff;
+}
+
+.perfil-foto img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #4caf50;
+}
+
+.verificado {
+  background: #4caf50;
+  border: none;
+  padding: 5px 12px;
+  color: #fff;
+  border-radius: 5px;
+  cursor: default;
+}

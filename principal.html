@@ -1,0 +1,924 @@
+<!-- <!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>principal</title>
+  <link rel="stylesheet" href="principal.css">
+</head>
+<body>
+
+
+  <header class="navbar">
+    <div class="logo">
+      <img src="2.png" alt="Logo OptiLife" />
+
+    </div>
+  
+    <nav class="nav-links">
+      <a href="principal.html">Início</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="relatorios.html">Relatórios e Histórico</a>
+      <a href="educacao.html">Educação e Sustentabilidade</a>
+      <a href="dicas.html">Dicas</a>
+      <a href="sobre.html">Sobre o site</a>
+    </nav>
+  
+    <div class="user-profile">
+      <img src="perfil.PNG" alt="Foto de Luiza" />
+      <span>Luiza</span>
+      <span class="dropdown-icon">▼</span>
+    </div>
+  </header>
+  
+
+  <section class="hero">
+    <video autoplay muted loop playsinline class="background-video">
+      <source src="pixverse2F_1745717507.mp4" type="video/mp4">
+    </video>
+
+
+
+
+
+    <div class="hero-content">
+      <h1>Transforme sua casa.<br>Otimize seu consumo.</h1>
+      <p>Tecnologia e sustentabilidade no seu dia a dia com a IA da OptiLife.</p>
+      <a href="#" class="btn">Saiba mais</a>
+    </div>
+  </section>
+
+<!- Botão flutuante da Lumi -->
+<!-- <div id="lumi-button" onclick="toggleChat()">
+  <img src="perfil.PNG" alt="Lumi" />
+</div> -->
+
+<!-- Caixa de chat -->
+<!-- <div id="lumi-chat">
+  <div class="chat-header">
+    <span>Lumi</span>
+    <button onclick="toggleChat()">✖</button>
+  </div>
+  <div class="chat-body" id="mensagens">
+    <div class="mensagem lumi">Olá! Como posso te ajudar hoje?</div>
+  </div>
+  <div class="chat-input">
+    <input type="text" id="entrada" placeholder="Digite sua pergunta..." />
+    <button id="enviar">Enviar</button>
+  </div>
+</div> -->
+
+<!-- <style> -->
+  <!-- /* Botão flutuante */
+  #lumi-button {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 60px;
+    height: 60px;
+    border-radius: 30%;
+    overflow: hidden;
+    cursor: pointer;
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+    z-index: 1000;
+  }
+
+  #lumi-button img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  /* Janela de chat */
+  #lumi-chat {
+    display: none;
+    position: fixed;
+    bottom: 90px;
+    right: 60px;
+    height: 820px;
+    width: 820px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+    font-family: Arial, sans-serif;
+    z-index: 1000;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    max-height: 500px;
+  }
+
+  .chat-header {
+    background: #053769;
+    color: white;
+    padding: 10px;
+    font-weight: bold;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .chat-header button {
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+  }
+
+  .chat-body {
+    padding: 10px;
+    flex: 1;
+    overflow-y: auto;
+    background: #f9f9f9;
+  }
+
+  .chat-input {
+    display: flex;
+    border-top: 1px solid #ccc;
+    padding: 10px;
+    gap: 5px;
+  }
+
+  .chat-input input {
+    flex: 1;
+    padding: 8px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+  }
+
+  .chat-input button {
+    background: #003366;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 10px;
+    cursor: pointer;
+  }
+
+  .mensagem {
+    margin-bottom: 10px;
+    padding: 8px 12px;
+    border-radius: 12px;
+    max-width: 90%;
+    clear: both;
+  }
+
+  .usuario {
+    background: #d0ebff;
+    align-self: flex-end;
+    margin-left: auto;
+    text-align: right;
+  }
+
+  .lumi {
+    background: #e6e6e6;
+    align-self: flex-start;
+    margin-right: auto;
+    text-align: left;
+  }
+</style>
+
+<script>
+  function toggleChat() {
+    const chatBox = document.getElementById('lumi-chat');
+    chatBox.style.display = chatBox.style.display === 'block' ? 'none' : 'block';
+  }
+
+  document.getElementById("enviar").addEventListener("click", () => {
+    const entrada = document.getElementById("entrada");
+    const mensagens = document.getElementById("mensagens");
+
+    const texto = entrada.value.trim().toLowerCase();
+    if (texto === "") return; -->
+
+    <!-- // Mensagem do usuário
+    const bolhaUsuario = document.createElement("div");
+    bolhaUsuario.className = "mensagem usuario";
+    bolhaUsuario.textContent = texto;
+    mensagens.appendChild(bolhaUsuario);
+
+    entrada.value = "";
+
+    setTimeout(() => {
+      const bolhaLumi = document.createElement("div");
+      bolhaLumi.className = "mensagem lumi";
+      let respostaLumi = "";
+
+      if (texto.includes("economizar energia em casa")) {
+        respostaLumi = "Para economizar energia em casa, você pode começar desligando as luzes ao sair de um cômodo, usar lâmpadas LED, evitar deixar aparelhos em stand-by e usar a máquina de lavar e a lava-louças com carga total.";
+      } else if (texto.includes("economizar água no banheiro")) {
+        respostaLumi = "No banheiro, você pode economizar água fechando a torneira ao escovar os dentes e ao se ensaboar, tomar banhos mais curtos e verificar se há vazamentos.";
+      } else if (texto.includes("importância de economizar água")) {
+        respostaLumi = "Economizar água é crucial para preservar os recursos naturais, garantir o abastecimento para as futuras gerações e reduzir os custos em sua conta.";
+      } else if (texto.includes("energias renováveis")) {
+        respostaLumi = "Energias renováveis são fontes de energia que se regeneram naturalmente, como a solar, eólica, hidrelétrica e biomassa, sendo importantes para reduzir a emissão de gases de efeito estufa.";
+      } else if (texto.includes("consumo de energia do chuveiro")) {
+        respostaLumi = "Para reduzir o consumo de energia do chuveiro, procure tomar banhos mais rápidos e, se possível, utilize a chave na posição 'verão', que geralmente consome menos energia.";
+      } else if (texto.includes("reutilizar a água da chuva")) {
+        respostaLumi = "Você pode reutilizar a água da chuva para regar plantas, lavar o carro e limpar áreas externas. Existem sistemas simples de captação que podem ser instalados em casa.";
+      } else if (texto.includes("economizar água na cozinha")) {
+        respostaLumi = "Na cozinha, evite lavar a louça com a torneira aberta continuamente, utilize a lava-louças com carga total e aproveite a água do cozimento de legumes para regar as plantas depois de fria.";
+      } else if (texto.includes("impacto do desperdício de energia")) {
+        respostaLumi = "O desperdício de energia contribui para o aumento da demanda por fontes não renováveis, a emissão de poluentes e o aquecimento global, além de aumentar os gastos com eletricidade.";
+      } else {
+        respostaLumi = "Olá! Como posso ajudar você a economizar energia ou água?";
+      }
+
+      bolhaLumi.textContent = respostaLumi;
+      mensagens.appendChild(bolhaLumi);
+      mensagens.scrollTop = mensagens.scrollHeight;
+    }, 500);
+  });
+</script> -->
+
+  
+  
+  <!-- <div class="card">
+    <div class="loader">
+      <p>Transformando com</p>
+      <div class="words">
+        <span class="word">consumo</span>
+        <span class="word">eficiência</span>
+        <span class="word">energia</span>
+        <span class="word">sustentabilidade</span>
+        <span class="word">consumo</span>
+      </div>
+    </div>
+  </div>
+
+  <div class=".p">
+    <p>
+      Nossa solução combina tecnologia inteligente com dados históricos e sensores para ajudar você a economizar. 
+      Entendendo energia, reduzindo o uso e tomando decisões baseadas em sustentabilidade e economia. Pequenas escolhas geram grandes impactos.
+    </p>
+    </div>
+  </section>
+  
+
+  <div class="container">
+    
+  </div>
+  
+
+  <section class="inteligencia">
+    <div class="content">
+      <img src="2.png" alt="Logo OptiLife" class="logo-img"> Substitua pela sua logo -->
+      <!-- <div>
+        <h3>Otimize seu consumo com inteligência</h3>
+        <p>
+          A IA da OptiLife coleta e interpreta seus dados de consumo em tempo real, oferecendo insights e dicas personalizadas para reduzir seus gastos e proteger o planeta.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-content">
+          <p>© 2025 OptiLife Economy. Todos os direitos reservados.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html> --> 
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Principal</title>
+</head>
+<body>
+
+  <link rel="canonical" href="https://getbootstrap.com/docs/5.3/examples/headers/">
+  <script src="../assets/js/color-modes.js"></script>
+  <link href="../assets/dist/css/bootstrap.min.css" rel="stylesheet">
+  <meta name="theme-color" content="#712cf9"><link href="principal.css" rel="stylesheet">
+  <style></style>
+  
+   <div class="b-example-divider"></div> <header class="p-3 mb-3 border-bottom"> <div class="container">
+     <div class="d-flex flex-wrap align-items-center justify-content-center justify-content-lg-start"> 
+    <a href="/" class="d-flex align-items-center mb-2 mb-lg-0 link-body-emphasis text-decoration-none"> 
+    <svg class="bi me-2" width="40" height="32" role="img" aria-label="Bootstrap">
+      <use xlink:href="#bootstrap"></use></svg> 
+  </a> <ul class="nav col-12 col-lg-auto me-lg-auto mb-2 justify-content-center mb-md-0"> 
+    <li><a href="#" class="nav-link px-2 link-secondary">Overview</a></li> <li><a href="#" 
+    class="nav-link px-2 link-body-emphasis">Inventory</a></li>
+     <li><a href="#" class="nav-link px-2 link-body-emphasis">Customers</a></li> <li><a
+       href="#" class="nav-link px-2 link-body-emphasis">Products</a></li> </ul> 
+       <form class="col-12 col-lg-auto mb-3 mb-lg-0 me-lg-3" role="search"> 
+        <input type="search" class="form-control" placeholder="Search..." aria-label="Search">
+       </form> <div class="dropdown text-end"> 
+        <a href="#" class="d-block link-body-emphasis text-decoration-none dropdown-toggle"
+         data-bs-toggle="dropdown" aria-expanded="false"> <img src="https://github.com/mdo.png" 
+         alt="mdo" width="32" height="32" class="rounded-circle"> </a> 
+         <ul class="dropdown-menu text-small"> <li><a class="dropdown-item" 
+          href="#">New project...</a></li> <li><a class="dropdown-item"
+             href="#">Settings</a></li> <li><a class="dropdown-item"
+               href="#">Profile</a></li> <li><hr class="dropdown-divider"></li>
+                <li><a class="dropdown-item" href="#">Sign out</a></li> </ul>
+               </div> </div> </div> 
+              </header>
+</body>
+</html> -->
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Principal</title>
+
+  <link rel="stylesheet" href="principal.css">
+
+  
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+  
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #1e1f22;
+      color: white;
+    }
+
+    .navbar-brand img {
+  height: 90px; /* você pode ajustar para 40px, 50px, etc */
+}
+
+    .navbar {
+      background-color: hsl(225, 100%, 14%);
+      border-bottom: 1px solid #3a3b3e;
+    }
+
+    .navbar-brand {
+      font-weight: bold;
+      font-size: 1.5rem;
+    }
+
+    .nav-link {
+      color: #ccc !important;
+      margin-right: 1rem;
+    }
+
+    .nav-link.active {
+      color: white !important;
+    }
+
+    .form-control {
+      background-color: #2b2d30;
+      color: white;
+      border: none;
+    }
+
+    .form-control::placeholder {
+      color: #bbb;
+    }
+
+    .avatar-btn {
+      border: none;
+      background: none;
+      padding: 0;
+    }
+
+    .avatar {
+      width: 35px;
+      height: 35px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    .dropdown-menu {
+      background-color: #2b2d30;
+      border: none;
+    }
+
+    .dropdown-item {
+      color: #fff;
+    }
+
+    .dropdown-item:hover {
+      background-color: #3a3b3e;
+    }
+
+    body {
+    background-color: #f8f9fa;
+}
+
+.carousel-item {
+    height: 400px;
+    color: white;
+}
+
+.carousel-item .container {
+    max-width: 700px;
+}
+
+.cards-section {
+    background-color: #1e2125;
+    color: white;
+}
+
+.cards-section .btn-secondary {
+    background-color: #6c757d;
+    border: none;
+}
+
+ body {
+      background-color: #1b1f23;
+      color: white;
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 900px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+    .featurette {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 40px 0;
+      border-top: 1px solid #555;
+    }
+    .featurette:nth-child(even) {
+      flex-direction: row-reverse;
+    }
+    .featurette img {
+      width: 500px;
+      height: 500px;
+      object-fit: cover;
+      border-radius: 4px;
+    }
+    .featurette-text {
+      flex: 1;
+      padding: 0 20px;
+    }
+    .featurette-text h2 {
+      font-size: 1.8rem;
+      margin-bottom: 10px;
+    }
+    .featurette-text p {
+      font-size: 0.95rem;
+      color: #ccc;
+    }
+
+    /* * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #0B1A38;
+    color: white;
+}
+
+.vantagens {
+    max-width: 1200px;
+    margin: auto;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.vantagens h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    color: #ffffff;
+}
+
+.vantagens .descricao {
+    font-size: 1.1rem;
+    color: #cbd5e1;
+    margin-bottom: 40px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background-color: #14274E;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: left;
+    transition: all 0.3s ease-in-out;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    border: 1px solid transparent;
+}
+
+.card h2 {
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+    color: #ffffff;
+}
+
+.card p {
+    font-size: 1rem;
+    margin-bottom: 10px;
+    color: #d1d5db;
+}
+
+.card a {
+    color: #4fc3f7;
+    font-weight: 500;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.card a:hover {
+    color: #81d4fa;
+    text-decoration: underline;
+}
+
+/* Efeito ao passar o mouse */
+/* .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+    border: 1px solid #4fc3f7;
+} */ 
+
+ * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #0a1f44;
+      color: white;
+      line-height: 1.6;
+    }
+
+    
+
+    /* Espaço para compensar cabeçalho fixo */
+    .spacer {
+      height: 70px;
+    }
+
+    /* Seção de vantagens */
+    .vantagens {
+      max-width: 1100px;
+      margin: auto;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .vantagens h2 {
+      font-size: 2rem;
+      margin-bottom: 10px;
+    }
+
+    .vantagens p {
+      color: #b5c8e6;
+      margin-bottom: 30px;
+    }
+
+    /* Grid de cartões */
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #0f2b5a;
+      border-radius: 10px;
+      padding: 20px;
+      text-align: left;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      border: 1px solid rgba(255,255,255,0.1);
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+    }
+
+    .card h3 {
+      font-size: 1.2rem;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .card p {
+      font-size: 0.95rem;
+      margin-bottom: 10px;
+      color: #b5c8e6;
+    }
+
+    .card ul {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    .card ul li {
+      color: #ffffff;
+      font-size: 0.9rem;
+      margin: 5px 0;
+    }
+
+    .highlight {
+      color: #00d4ff;
+      font-weight: bold;
+    }
+
+
+  </style>
+</head>
+<body>
+
+  <header class="meu-header">
+  <nav class="navbar navbar-expand-lg px-4 py-3">
+   <a class="navbar-brand me-3" href="#">
+  <img src="2.png" alt="Logo OptiLife" height="35">
+</a>
+
+    <div class="collapse navbar-collapse">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link" href="#">início</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" href="#">Dashboard</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Relatórios</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Sobre o site</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" href="#">Plano</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" href="#">Lumi</a>
+        </li>
+      </ul>
+      <form class="d-flex align-items-center me-3" role="search">
+        <input class="form-control me-2" type="search" placeholder="Pesquise..." aria-label="Search" />
+        
+      </form>
+
+      <!-- Dropdown com foto de perfil -->
+      <!-- Dropdown com foto de perfil -->
+<div class="dropdown">
+  <button class="avatar-btn" data-bs-toggle="dropdown" aria-expanded="false">
+    <img src="https://i.pravatar.cc/300" alt="Avatar" class="avatar" />
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><a class="dropdown-item" href="editperfil.html">Editar Perfil</a></li>
+    <li><a class="dropdown-item" href="index.html">Sair</a></li>
+  </ul>
+</div>
+</header>
+
+    </div>
+  </nav>
+
+<!-- Carrossel -->
+<div id="meuCarrossel" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+        <div class="carousel-item active bg-secondary text-dark p-5">
+            <div class="container">
+                <h1>Exemplo de título.</h1>
+                <p>Algum conteúdo de espaço reservado representativo para o primeiro slide do carrossel.</p>
+                <a href="#" class="btn btn-primary">Inscreva-se hoje</a>
+            </div>
+        </div>
+        <div class="carousel-item bg-secondary p-5">
+            <div class="container">
+                <h1>Segundo slide</h1>
+                <p>Outro texto de exemplo para o carrossel.</p>
+                <a href="#" class="btn btn-primary">Saiba mais</a>
+            </div>
+        </div>
+        <div class="carousel-item bg-secondary p-5">
+            <div class="container">
+                <h1>Terceiro slide</h1>
+                <p>Mais conteúdo de exemplo no carrossel.</p>
+                <a href="#" class="btn btn-primary">Ver detalhes</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Controles -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#meuCarrossel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#meuCarrossel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+    </button>
+
+    <!-- Indicadores -->
+    <div class="carousel-indicators">
+        <button type="button" data-bs-target="#meuCarrossel" data-bs-slide-to="0" class="active"></button>
+        <button type="button" data-bs-target="#meuCarrossel" data-bs-slide-to="1"></button>
+        <button type="button" data-bs-target="#meuCarrossel" data-bs-slide-to="2"></button>
+    </div>
+</div>
+
+<!-- Seção de cards -->
+<section class="cards-section py-5">
+    <div class="container text-center">
+        <div class="row">
+            <div class="col-lg-4">
+                <img src="https://via.placeholder.com/140" class="rounded-circle mb-3" alt="">
+                <h2>Cabeçalho</h2>
+                <p>Um pouco de conteúdo de espaço reservado representativo para as três colunas de texto abaixo do carrossel. Esta é a primeira coluna.</p>
+                <p><a class="btn btn-secondary" href="#">Ver detalhes »</a></p>
+            </div>
+            <div class="col-lg-4">
+                <img src="https://via.placeholder.com/140" class="rounded-circle mb-3" alt="">
+                <h2>Cabeçalho</h2>
+                <p>Mais um conteúdo interessante e representativo de espaço reservado. Desta vez, passamos para a segunda coluna.</p>
+                <p><a class="btn btn-secondary" href="#">Ver detalhes »</a></p>
+            </div>
+            <div class="col-lg-4">
+                <img src="https://via.placeholder.com/140" class="rounded-circle mb-3" alt="">
+                <h2>Cabeçalho</h2>
+                <p>E por último, a terceira coluna de conteúdo representativo do espaço reservado.</p>
+                <p><a class="btn btn-secondary" href="#">Ver detalhes »</a></p>
+            </div>
+        </div>
+    </div>
+</section>
+
+  <!-- <section class="vantagens">
+        <h1>Vantagens de ser OptiLife</h1>
+        <p class="descricao">
+            Tecnologia e inteligência para reduzir consumo, economizar dinheiro e gerar impacto positivo no planeta —
+            com a ajuda da sua IA, <strong>LUMI</strong>.
+        </p>
+
+        <div class="cards">
+            <div class="card">
+                <h2>Economia Garantida</h2>
+                <p>Até X% de redução no consumo de água e energia com recomendações personalizadas.</p>
+                <a href="#">Relatórios mensais de economia.</a>
+            </div>
+
+            <div class="card">
+                <h2>Sustentabilidade Real</h2>
+                <p>Veja seu impacto em litros de água e kWh economizados.</p>
+                <a href="#">CO₂ evitado mostrado em tempo real.</a>
+            </div>
+
+            <div class="card">
+                <h2>Assistente Virtual Inteligente (LUMI)</h2>
+                <p>Dicas em tempo real para otimizar consumo.</p>
+                <a href="#">Respostas para dúvidas sobre sustentabilidade.</a>
+            </div>
+
+            <div class="card">
+                <h2>Relatórios e Histórico Avançados</h2>
+                <p>Comparativos mensais e anuais detalhados.</p>
+                <a href="#">Estatísticas por categoria (luz, água, gás).</a>
+            </div>
+
+            <div class="card">
+                <h2>Gamificação e Metas</h2>
+                <p>Transforme economia em motivação diária.</p>
+                <a href="#">Pontos e medalhas virtuais.</a><br>
+                
+            </div>
+
+            <div class="card">
+                <h2>Planos Flexíveis</h2>
+                <p>Do grátis ao premium, para cada perfil de consumo.</p>
+                <a href="#">Teste grátis por 7 dias no plano Pro.</a>
+            </div>
+
+            <div class="card">
+                <h2>Comunidade Sustentável</h2>
+                <p>Aprenda e compartilhe dicas com outros usuários.</p>
+                <a href="#">Fórum/grupos para trocar dicas.</a><br>
+                <a href="#">Desafios coletivos de redução.</a>
+            </div>
+        </div>
+    </section> -->
+
+     
+
+  <div class="spacer"></div>
+
+  <section class="vantagens">
+    <h2>Vantagens de ser OptiLife</h2>
+    <p>Tecnologia e inteligência para reduzir consumo, economizar dinheiro e gerar impacto positivo no planeta — com a ajuda da sua IA, <span class="highlight">LUMI</span>.</p>
+
+    <div class="cards">
+      <div class="card">
+        <h3> Economia Garantida</h3>
+        <p>Até X% de redução no consumo de água e energia com recomendações personalizadas.</p>
+        <ul>
+          <li>✔ Relatórios mensais de economia.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3> Sustentabilidade Real</h3>
+        <p>Veja seu impacto em <span class="highlight">litros</span> de água e <span class="highlight">kWh</span> economizados.</p>
+        <ul>
+          <li>✔ CO₂ evitado mostrado em tempo real.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3> Assistente Virtual Inteligente</h3>
+        <p>A <span class="highlight">LUMI</span> dá sugestões em tempo real para otimizar seu consumo.</p>
+        <ul>
+          <li>✔ Respostas para dúvidas sobre sustentabilidade.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3> Relatórios e Histórico Avançados</h3>
+        <p>Gráficos interativos com comparativos mensais e anuais.</p>
+        <ul>
+          <li>✔ Estatísticas por categoria (luz, água, gás).</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3> Gamificação e Metas</h3>
+        <p>Transforme economia em motivação diária.</p>
+        <ul>
+          <li>✔ Pontos de sustentabilidade e medalhas virtuais.</li>
+          
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3> Planos Flexíveis</h3>
+        <p>Do grátis ao premium, para cada perfil de consumo.</p>
+        <ul>
+          <li>✔ Teste grátis por 7 dias no plano Pro.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3> Comunidade Sustentável</h3>
+        <p>Participe, compartilhe e aprenda com outras pessoas.</p>
+        <ul>
+          <li>✔ Fórum/grupos para trocar dicas.</li>
+          <li>✔ Desafios coletivos de redução de consumo.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+
+<div class="container">
+    <!-- Primeiro bloco -->
+    <div class="featurette">
+      <div class="featurette-text">
+        <h2><strong>Primeiro título do featurette.</strong> Vai te deixar de queixo caído.</h2>
+        <p>Um ótimo conteúdo provido para o primeiro featurette aqui. Imagine uma prosa emocionante sobre energia renovável.</p>
+      </div>
+      <img src="https://images.unsplash.com/photo-1509395176047-4a66953fd231" alt="Painéis solares gerando energia">
+    </div>
+
+    <!-- Segundo bloco -->
+    <div class="featurette">
+      <div class="featurette-text">
+        <h2>Ah, sim, é muito bom. <strong>Veja você mesmo.</strong></h2>
+        <p>Outro featurette? Claro. Mais conteúdo de espaço reservado para mostrar como a energia eólica pode mudar o mundo.</p>
+      </div>
+      <img src="https://lh3.googleusercontent.com/gg-dl/AJfQ9KTj6QyEhG4GmskDd_UhpqfT9PZbKLQyrGwQcWQRiWG1li15CRUHgEzBh4a3VrJS5QyTvKLrVSovACJtDNwHZI-WpGuBy4YXGskBpykLs-RrVvFTQV6qpO2CXrs4wnampV-J3-VZ2e0GsXTkBL7FSp_0IrhKWHphHBkTV9pdEynuUcfs=s1024" alt="Turbinas eólicas gerando energia">
+    </div>
+
+    <!-- Terceiro bloco -->
+    <div class="featurette">
+      <div class="featurette-text">
+        <h2><strong>E por último, este.</strong> Xeque-mate.</h2>
+        <p>Este é o último bloco para mostrar como a energia elétrica e tecnologia caminham juntas para o futuro.</p>
+      </div>
+      <img src="https://lh3.googleusercontent.com/gg-dl/AJfQ9KQX3_7Jk1MS0oRyh75QAsrxIU7T1E0Js-YKcZHNoG1BPpTZDejsdTEFoE44NL1Ziqph_ZEHI2i2BxV1RlaTwZQLAZl7-zpwvhthfPP_K8HU-5Cn69sLg5bS9I7np-iaNLTYEmJZtcLO5PpitMtdsH1WK8MCgCD7SCqeN6IuI4AZOcxN=s1024" alt="Cidade iluminada com energia elétrica">
+    </div>
+  </div>
+</body>
+</html>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="principal.js"></script>
+</body>
+</html>
+
+
+  
+
+ 
